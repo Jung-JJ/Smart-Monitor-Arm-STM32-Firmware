@@ -1,0 +1,11 @@
+# Local build output (already tracked files require separate cleanup).
+/Debug/
+/Release/
+/.settings/
+*.launch
+
+# Python bytecode and local measurement data.
+__pycache__/
+*.py[cod]
+/encoder_motion_*.csv
+/encoder_stationary_*.csv
