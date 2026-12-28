@@ -6,9 +6,17 @@
 
 시연 영상을 4배속으로 줄인 화면입니다.
 
-<img src="docs/demo.gif" width="480">
+<a href="https://youtu.be/YzGoQRuod8U"><img src="docs/demo.gif" width="480"></a>
+
+[유튜브에서 원래 속도로 보기](https://youtu.be/YzGoQRuod8U)
 
 전체 개발 과정과 시험 데이터는 개발 보고서([Word](docs/Report.docx), [PDF](docs/Report.pdf))에 있습니다.
+
+## 수상
+
+국립한밭대학교 제15회 AI+X 캡스톤디자인 작품전시회에서 **장려상**을 받았습니다(2026년 12월 4일, 팀 MoniMate). 팀원 이름은 가렸습니다.
+
+<img src="docs/award.jpg" width="320">
 
 ## 제가 구현한 부분
 
